@@ -1,0 +1,5 @@
+# Basic requirements (none strictly required for CLI)
+# Optional (install to enable charts and analysis)
+matplotlib
+pandas
+pytest
